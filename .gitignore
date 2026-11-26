@@ -1,0 +1,35 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Runtime database & logs
+*.db
+*.sqlite
+*.sqlite3
+logs/
+*.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Note: keep artifacts/models and data/raw tracked or document Git LFS if large;
+# uncomment below if you exclude large binaries in your fork.
+# artifacts/models/*.joblib
