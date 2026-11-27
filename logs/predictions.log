@@ -1,0 +1,9 @@
+2026-11-25 21:51:28 | INFO     | aeropredict.predictions | Prediction 63c1f86a-f23e-43cc-83f5-d291a91627d5 | IndiGo BOM->DEL | prob=0.9896 | pred=Delayed | thr=0.750
+2026-11-25 21:54:16 | INFO     | aeropredict.predictions | Prediction 1fccc4bc-6916-4ea8-bdc0-9e7f60f5d85e | IndiGo BOM->DEL | prob=0.9530 | pred=Delayed | thr=0.840
+2026-11-25 21:54:16 | INFO     | aeropredict.predictions | Prediction 070249d1-73a3-434c-9e48-d4864a0b0fa7 | IndiGo BOM->DEL | prob=0.9530 | pred=Delayed | thr=0.840
+2026-11-25 21:55:34 | INFO     | aeropredict.predictions | Prediction 10b4f3bf-6861-460b-a508-8f35c51aeaf2 | Air India BOM->DEL | prob=0.9519 | pred=Delayed | thr=0.750
+2026-11-25 21:57:05 | INFO     | aeropredict.predictions | Prediction c6e8a2bc-7f0f-4db2-8589-85a2b5e88352 | IndiGo BOM->DEL | prob=0.9530 | pred=Delayed | thr=0.840
+2026-11-25 21:57:06 | INFO     | aeropredict.predictions | Prediction c8d5b134-a1e2-490a-8803-1ec4cbe2a18b | IndiGo BOM->DEL | prob=0.9530 | pred=Delayed | thr=0.840
+2026-11-25 22:47:35 | INFO     | aeropredict.predictions | Prediction 0e743da5-bdbc-40aa-ae28-ce98b828863d | Air India BOM->DEL | prob=0.9519 | pred=Delayed | thr=0.750
+2026-11-25 22:50:00 | INFO     | aeropredict.predictions | Prediction 5e762ad7-bf8d-4bcc-b990-b16851298d19 | Air India Express ATQ->BHO | prob=0.9742 | pred=Delayed | thr=0.750
+2026-11-26 22:11:05 | INFO     | aeropredict.predictions | Prediction 28dd1487-8fba-46b6-8278-3a26fadeb6ea | Akasa Air AKD->AMD | prob=0.9835 | pred=Delayed | thr=0.750

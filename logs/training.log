@@ -1,0 +1,25 @@
+2026-11-25 17:29:24 | INFO     | aeropredict.training | Starting AeroPredict AI training pipeline (fast_mode=False)
+2026-11-25 17:29:26 | INFO     | aeropredict.training | Splits created | train=96000 | strat_test=24000 | temporal_holdout=30000
+2026-11-25 17:29:32 | INFO     | aeropredict.training | Transformed feature matrix shape: (96000, 239) (239 features)
+2026-11-25 17:40:11 | INFO     | aeropredict.training | Starting AeroPredict AI training pipeline (fast_mode=False)
+2026-11-25 17:40:14 | INFO     | aeropredict.training | Splits created | train=96000 | strat_test=24000 | temporal_holdout=30000
+2026-11-25 17:40:22 | INFO     | aeropredict.training | Transformed feature matrix shape: (96000, 239) (239 features)
+2026-11-25 17:50:10 | INFO     | aeropredict.training | Starting AeroPredict AI training pipeline (fast_mode=False)
+2026-11-25 17:50:13 | INFO     | aeropredict.training | Splits created | train=96000 | strat_test=24000 | temporal_holdout=30000
+2026-11-25 17:50:19 | INFO     | aeropredict.training | Transformed feature matrix shape: (96000, 239) (239 features)
+2026-11-25 18:00:46 | INFO     | aeropredict.training | Preparing 5 leakage-free Stratified CV folds...
+2026-11-25 18:01:00 | INFO     | aeropredict.training | Running 5-fold CV and holdout evaluation for Logistic Regression
+2026-11-25 18:01:28 | INFO     | aeropredict.training | Running 5-fold CV and holdout evaluation for Decision Tree
+2026-11-25 18:02:31 | INFO     | aeropredict.training | Running 5-fold CV and holdout evaluation for Random Forest
+2026-11-25 21:32:08 | INFO     | aeropredict.training | Starting AeroPredict AI training pipeline (fast_mode=False)
+2026-11-25 21:32:10 | INFO     | aeropredict.training | Splits created | train=96000 | strat_test=24000 | temporal_holdout=30000
+2026-11-25 21:32:15 | INFO     | aeropredict.training | Transformed feature matrix shape: (96000, 239) (239 features)
+2026-11-25 21:38:20 | INFO     | aeropredict.training | Preparing 5 leakage-free Stratified CV folds...
+2026-11-25 21:38:37 | INFO     | aeropredict.training | Running 5-fold CV and holdout evaluation for Logistic Regression
+2026-11-25 21:39:26 | INFO     | aeropredict.training | Running 5-fold CV and holdout evaluation for Decision Tree
+2026-11-25 21:40:24 | INFO     | aeropredict.training | Running 5-fold CV and holdout evaluation for Random Forest
+2026-11-25 21:42:27 | INFO     | aeropredict.training | Running 5-fold CV and holdout evaluation for Gradient Boosting
+2026-11-25 21:45:53 | INFO     | aeropredict.training | Running 5-fold CV and holdout evaluation for XGBoost
+2026-11-25 21:46:20 | INFO     | aeropredict.training | Running 5-fold CV and holdout evaluation for LightGBM
+2026-11-25 21:47:16 | INFO     | aeropredict.training | Selected best model: LightGBM (optimal_threshold=0.750)
+2026-11-25 21:50:06 | INFO     | aeropredict.training | Training pipeline finished cleanly. Artifacts saved in C:\Users\Siddhesh\.gemini\antigravity\scratch\aeropredict_ai\artifacts
