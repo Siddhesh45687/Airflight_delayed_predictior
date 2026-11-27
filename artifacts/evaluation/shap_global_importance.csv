@@ -1,0 +1,240 @@
+feature,mean_abs_shap,domain
+Congestion_x_Turnaround,0.689845,Airport Congestion
+Origin_Congestion_Index,0.370566,Airport Congestion
+Inbound_Delay_Ratio,0.130269,Previous Operational Delays
+Previous_Flight_Delay_Minutes,0.062829,Previous Operational Delays
+Peak_x_Congestion,0.060705,Airport Congestion
+Route_Frequency,0.053237,Airport Congestion
+Humidity_pct,0.050164,Weather
+Weather_Severity,0.049384,Weather
+Departure_Time_Sin,0.049175,Schedule & Calendar
+Wind_Speed_kmh,0.048681,Weather
+Rainfall_mm,0.048183,Weather
+Day_of_Week,0.047979,Schedule & Calendar
+Turnaround_Risk_Index,0.047648,Previous Operational Delays
+Cloud_Cover_pct,0.045688,Weather
+Visibility_km,0.041631,Weather
+Origin_Traffic_Share,0.037954,Airport Congestion
+Temperature_C,0.03738,Weather
+Day_of_Week_Sin,0.03707,Schedule & Calendar
+Scheduled_Departure_Minute,0.033635,Schedule & Calendar
+Departure_Time_Cos,0.026378,Schedule & Calendar
+Destination_Traffic_Share,0.021425,Destination Route
+Scheduled_Departure_Time,0.021395,Schedule & Calendar
+Airline_IndiGo,0.019355,Airline Carrier
+Month,0.018994,Schedule & Calendar
+Month_Sin,0.018356,Schedule & Calendar
+Origin_Airport_COK,0.017633,Airport Congestion
+Airline_Akasa Air,0.015588,Airline Carrier
+Airline_SpiceJet,0.014229,Airline Carrier
+Month_Cos,0.013291,Schedule & Calendar
+Day_of_Week_Cos,0.012623,Schedule & Calendar
+Destination_Airport_AMD,0.011929,Destination Route
+Airline_Alliance Air,0.010647,Airline Carrier
+Peak_Hour,0.010362,Airport Congestion
+Origin_Airport_BLR,0.010166,Airport Congestion
+Airline_Air India,0.009985,Airline Carrier
+Airline_Air India Express,0.008274,Airline Carrier
+Origin_Airport_CCU,0.007119,Airport Congestion
+Airline_Vistara,0.006371,Airline Carrier
+Origin_Airport_HYD,0.006369,Airport Congestion
+Previous_Delay_Category_Minor,0.006129,Previous Operational Delays
+Visibility_Category_Good,0.004474,Weather
+Weekend_Indicator,0.004243,Schedule & Calendar
+Destination_Airport_BLR,0.003672,Destination Route
+Congestion_Category_High,0.003307,Airport Congestion
+Scheduled_Departure_Hour,0.003045,Schedule & Calendar
+Origin_Airport_BOM,0.003032,Airport Congestion
+Destination_Airport_MAA,0.003008,Destination Route
+Seasonal_Indicator_Post_Monsoon,0.002581,Schedule & Calendar
+Destination_Airport_CCU,0.002268,Destination Route
+Airline_Star Air,0.002261,Airline Carrier
+Congestion_Category_Moderate,0.002214,Airport Congestion
+Is_Morning_Flight,0.002086,Schedule & Calendar
+Origin_Airport_GOI,0.002009,Airport Congestion
+Destination_Airport_BDQ,0.001693,Destination Route
+Visibility_Category_Moderate,0.001667,Weather
+Is_Afternoon_Flight,0.001667,Schedule & Calendar
+Is_Evening_Flight,0.001654,Schedule & Calendar
+Destination_Airport_COK,0.00161,Destination Route
+Destination_Airport_BOM,0.00156,Destination Route
+Origin_Airport_JRH,0.001525,Airport Congestion
+Destination_Airport_JLR,0.001462,Destination Route
+Origin_Airport_UDR,0.001258,Airport Congestion
+Seasonal_Indicator_Monsoon,0.001231,Schedule & Calendar
+Is_Night_Flight,0.001141,Schedule & Calendar
+Origin_Airport_HBX,0.001109,Airport Congestion
+Origin_Airport_AMD,0.00107,Airport Congestion
+Destination_Airport_JAI,0.000948,Destination Route
+Origin_Airport_DED,0.000894,Airport Congestion
+Destination_Airport_HYD,0.000884,Destination Route
+Destination_Airport_DIB,0.000824,Destination Route
+Origin_Airport_BHO,0.000822,Airport Congestion
+Origin_Airport_NAG,0.000805,Airport Congestion
+Destination_Airport_PAT,0.000637,Destination Route
+Origin_Airport_IMF,0.000595,Airport Congestion
+Origin_Airport_MAA,0.000572,Airport Congestion
+Destination_Airport_MYQ,0.000543,Destination Route
+Destination_Airport_IXA,0.000535,Destination Route
+Destination_Airport_VOBL,0.000531,Destination Route
+Destination_Airport_IXM,0.000477,Destination Route
+Origin_Airport_RAJ,0.000461,Airport Congestion
+Previous_Delay_Category_Moderate,0.00046,Previous Operational Delays
+Origin_Airport_STV,0.00046,Airport Congestion
+Origin_Airport_ATQ,0.000434,Airport Congestion
+Destination_Airport_LKO,0.000434,Destination Route
+Destination_Airport_TRV,0.000433,Destination Route
+Origin_Airport_DMU,0.000426,Airport Congestion
+Destination_Airport_BBI,0.00042,Destination Route
+Origin_Airport_IXC,0.000414,Airport Congestion
+Origin_Airport_KUU,0.000391,Airport Congestion
+Destination_Airport_IXR,0.000385,Destination Route
+Destination_Airport_VGA,0.000379,Destination Route
+Departure_Time_Bucket_Morning,0.000375,Schedule & Calendar
+Origin_Airport_CJB,0.000364,Airport Congestion
+Origin_Airport_VTU,0.000331,Airport Congestion
+Origin_Airport_PNQ,0.000326,Airport Congestion
+Origin_Airport_JDH,0.000302,Airport Congestion
+Seasonal_Indicator_Winter,0.000281,Schedule & Calendar
+Congestion_Category_Low,0.000274,Airport Congestion
+Weather_Rain,0.000264,Weather
+Destination_Airport_JSA,0.000251,Destination Route
+Visibility_Category_High,0.000236,Weather
+Destination_Airport_DBR,0.000231,Destination Route
+Origin_Airport_AGR,0.000229,Airport Congestion
+Destination_Airport_KNU,0.000228,Destination Route
+Destination_Airport_GAU,0.00022,Destination Route
+Origin_Airport_IXY,0.000218,Airport Congestion
+Origin_Airport_ISK,0.000209,Airport Congestion
+Seasonal_Indicator_Summer,0.000196,Schedule & Calendar
+Origin_Airport_CNN,0.000193,Airport Congestion
+Destination_Airport_IXJ,0.00017,Destination Route
+Destination_Airport_IXC,0.000152,Destination Route
+Destination_Airport_JRH,0.000149,Destination Route
+Destination_Airport_BHU,0.000138,Destination Route
+Destination_Airport_BKB,0.000126,Destination Route
+Origin_Airport_DHM,0.000101,Airport Congestion
+Origin_Airport_IXR,9.9e-05,Airport Congestion
+Origin_Airport_RPR,7.4e-05,Airport Congestion
+Destination_Airport_RAJ,6.4e-05,Destination Route
+Origin_Airport_BKB,5.8e-05,Airport Congestion
+Destination_Airport_SXR,5.5e-05,Destination Route
+Origin_Airport_AKD,4.6e-05,Airport Congestion
+Origin_Airport_RDP,0.0,Airport Congestion
+Origin_Airport_REW,0.0,Airport Congestion
+Origin_Airport_PBD,0.0,Airport Congestion
+Origin_Airport_LEH,0.0,Airport Congestion
+Origin_Airport_MYQ,0.0,Airport Congestion
+Origin_Airport_PAT,0.0,Airport Congestion
+Origin_Airport_SHL,0.0,Airport Congestion
+Origin_Airport_IXG,0.0,Airport Congestion
+Origin_Airport_IXD,0.0,Airport Congestion
+Origin_Airport_IXJ,0.0,Airport Congestion
+Origin_Airport_IXU,0.0,Airport Congestion
+Origin_Airport_IXW,0.0,Airport Congestion
+Origin_Airport_BBI,0.0,Airport Congestion
+Origin_Airport_DIU,0.0,Airport Congestion
+Origin_Airport_GWL,0.0,Airport Congestion
+Origin_Airport_GOP,0.0,Airport Congestion
+Origin_Airport_GAY,0.0,Airport Congestion
+Origin_Airport_GAU,0.0,Airport Congestion
+Origin_Airport_DIB,0.0,Airport Congestion
+Origin_Airport_IDR,0.0,Airport Congestion
+Origin_Airport_IXA,0.0,Airport Congestion
+Origin_Airport_IXB,0.0,Airport Congestion
+Origin_Airport_BHU,0.0,Airport Congestion
+Origin_Airport_DEL,0.0,Airport Congestion
+Origin_Airport_BDQ,0.0,Airport Congestion
+Origin_Airport_BHJ,0.0,Airport Congestion
+Origin_Airport_DBR,0.0,Airport Congestion
+Origin_Airport_AJL,0.0,Airport Congestion
+Airline_Fly91,0.0,Airline Carrier
+Origin_Airport_NDC,0.0,Airport Congestion
+Origin_Airport_KNU,0.0,Airport Congestion
+Origin_Airport_LKO,0.0,Airport Congestion
+Origin_Airport_IXM,0.0,Airport Congestion
+Origin_Airport_IXZ,0.0,Airport Congestion
+Origin_Airport_JAI,0.0,Airport Congestion
+Origin_Airport_JGA,0.0,Airport Congestion
+Origin_Airport_JLR,0.0,Airport Congestion
+Origin_Airport_JSA,0.0,Airport Congestion
+Origin_Airport_IXE,0.0,Airport Congestion
+Destination_Airport_BHJ,0.0,Destination Route
+Destination_Airport_BHO,0.0,Destination Route
+Origin_Airport_VTZ,0.0,Airport Congestion
+Destination_Airport_CJB,0.0,Destination Route
+Origin_Airport_VGA,0.0,Airport Congestion
+Origin_Airport_VDY,0.0,Airport Congestion
+Origin_Airport_VNS,0.0,Airport Congestion
+Origin_Airport_VOPN,0.0,Airport Congestion
+Origin_Airport_VOPC,0.0,Airport Congestion
+Origin_Airport_VOBL,0.0,Airport Congestion
+Origin_Airport_SLV,0.0,Airport Congestion
+Origin_Airport_TCR,0.0,Airport Congestion
+Origin_Airport_TIR,0.0,Airport Congestion
+Origin_Airport_SXR,0.0,Airport Congestion
+Origin_Airport_SXV,0.0,Airport Congestion
+Destination_Airport_IXZ,0.0,Destination Route
+Destination_Airport_IXY,0.0,Destination Route
+Destination_Airport_IXW,0.0,Destination Route
+Destination_Airport_IXU,0.0,Destination Route
+Destination_Airport_IXG,0.0,Destination Route
+Destination_Airport_IXB,0.0,Destination Route
+Destination_Airport_IXD,0.0,Destination Route
+Destination_Airport_IXE,0.0,Destination Route
+Destination_Airport_IDR,0.0,Destination Route
+Destination_Airport_IMF,0.0,Destination Route
+Destination_Airport_ISK,0.0,Destination Route
+Destination_Airport_DMU,0.0,Destination Route
+Destination_Airport_GOI,0.0,Destination Route
+Destination_Airport_GOP,0.0,Destination Route
+Destination_Airport_GWL,0.0,Destination Route
+Destination_Airport_HBX,0.0,Destination Route
+Destination_Airport_CNN,0.0,Destination Route
+Destination_Airport_DED,0.0,Destination Route
+Destination_Airport_DEL,0.0,Destination Route
+Destination_Airport_DIU,0.0,Destination Route
+Destination_Airport_DHM,0.0,Destination Route
+Destination_Airport_GAY,0.0,Destination Route
+Origin_Airport_TRV,0.0,Airport Congestion
+Origin_Airport_TRZ,0.0,Airport Congestion
+Destination_Airport_ATQ,0.0,Destination Route
+Destination_Airport_AGR,0.0,Destination Route
+Destination_Airport_AJL,0.0,Destination Route
+Destination_Airport_AKD,0.0,Destination Route
+Destination_Airport_LEH,0.0,Destination Route
+Destination_Airport_KUU,0.0,Destination Route
+Destination_Airport_JDH,0.0,Destination Route
+Destination_Airport_JGA,0.0,Destination Route
+Destination_Airport_VDY,0.0,Destination Route
+Destination_Airport_UDR,0.0,Destination Route
+Destination_Airport_TRZ,0.0,Destination Route
+Destination_Airport_TIR,0.0,Destination Route
+Destination_Airport_SXV,0.0,Destination Route
+Destination_Airport_TCR,0.0,Destination Route
+Destination_Airport_SLV,0.0,Destination Route
+Destination_Airport_STV,0.0,Destination Route
+Destination_Airport_REW,0.0,Destination Route
+Destination_Airport_RDP,0.0,Destination Route
+Destination_Airport_SHL,0.0,Destination Route
+Destination_Airport_RPR,0.0,Destination Route
+Destination_Airport_PNQ,0.0,Destination Route
+Destination_Airport_NAG,0.0,Destination Route
+Destination_Airport_NDC,0.0,Destination Route
+Destination_Airport_PBD,0.0,Destination Route
+Departure_Time_Bucket_Night,0.0,Schedule & Calendar
+Departure_Time_Bucket_Evening,0.0,Schedule & Calendar
+Departure_Time_Bucket_Early_Morning,0.0,Schedule & Calendar
+Departure_Time_Bucket_Afternoon,0.0,Schedule & Calendar
+Weather_Cloudy,0.0,Weather
+Weather_Heavy Rain,0.0,Weather
+Destination_Airport_VTZ,0.0,Destination Route
+Weather_Clear/Partly Cloudy,0.0,Weather
+Destination_Airport_VOPC,0.0,Destination Route
+Destination_Airport_VNS,0.0,Destination Route
+Destination_Airport_VTU,0.0,Destination Route
+Destination_Airport_VOPN,0.0,Destination Route
+Visibility_Category_Low,0.0,Weather
+Congestion_Category_Critical,0.0,Airport Congestion
+Previous_Delay_Category_None,0.0,Previous Operational Delays
+Previous_Delay_Category_Severe,0.0,Previous Operational Delays

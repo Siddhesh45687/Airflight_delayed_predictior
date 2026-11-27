@@ -1,0 +1,26 @@
+Flight_Date,Airline,Origin_Airport,Destination_Airport,Scheduled_Departure_Hour,Scheduled_Departure_Minute,Day_of_Week,Month,Is_Weekend,Peak_Hour,Weather,Temperature_C,Humidity_pct,Wind_Speed_kmh,Visibility_km,Rainfall_mm,Cloud_Cover_pct,Origin_Congestion_Index,Previous_Flight_Delay_Minutes,Turnaround_Risk_Index,Flight_Number,Predicted_Delay_Class,Prediction_Label,Delay_Probability,Risk_Category,Decision_Threshold,Model_Version
+2025-12-04,IndiGo,BOM,DEL,13,57,3,12,0,0,Rain,20.3,46.1,4.3,9.8,5.2,0.0,63.5,0,23.9,IN8723,1,Delayed,0.9544,High / Critical Risk,0.75,1.0.0
+2024-01-15,IndiGo,CCU,HYD,19,14,0,1,0,1,Clear/Partly Cloudy,15.3,70.5,8.9,11.7,0.4,39.8,95.3,1,31.5,IN558,1,Delayed,0.9697,High / Critical Risk,0.75,1.0.0
+2023-11-06,Vistara,HYD,DEL,8,50,0,11,0,1,Rain,20.2,53.7,7.8,9.6,4.3,16.6,100.0,1,41.5,VI4949,1,Delayed,0.9474,High / Critical Risk,0.75,1.0.0
+2025-08-08,SpiceJet,BLR,DIB,11,56,4,8,0,0,Rain,28.3,42.0,1.5,12.6,4.6,23.6,51.1,1,28.2,SP3196,1,Delayed,0.8632,High / Critical Risk,0.75,1.0.0
+2023-09-09,IndiGo,BLR,JGA,22,59,5,9,1,0,Rain,28.9,58.5,1.3,11.3,3.5,36.2,67.0,0,27.9,IN8458,1,Delayed,0.9462,High / Critical Risk,0.75,1.0.0
+2025-03-10,Akasa Air,AMD,BLR,6,15,0,3,0,0,Rain,21.6,57.6,3.9,8.6,4.7,25.6,70.9,9,39.7,AK2545,1,Delayed,0.9655,High / Critical Risk,0.75,1.0.0
+2025-02-17,Air India Express,BHU,DEL,17,12,0,2,0,1,Clear/Partly Cloudy,19.1,44.5,3.5,13.4,0.0,19.9,73.1,7,44.6,AI4360,1,Delayed,0.9676,High / Critical Risk,0.75,1.0.0
+2023-11-18,Alliance Air,BOM,DEL,23,13,5,11,1,0,Rain,19.3,49.4,1.7,10.1,4.4,11.2,79.8,6,33.3,AL5993,1,Delayed,0.9802,High / Critical Risk,0.75,1.0.0
+2023-11-18,Air India,CCU,IXR,16,28,5,11,1,0,Clear/Partly Cloudy,18.7,67.1,5.6,8.4,2.9,42.3,60.7,4,23.5,AI8699,1,Delayed,0.9683,High / Critical Risk,0.75,1.0.0
+2025-11-18,IndiGo,BOM,SXR,13,3,1,11,0,0,Clear/Partly Cloudy,28.1,40.3,5.3,12.1,0.0,29.6,42.2,3,17.9,IN7828,0,Not Delayed,0.0456,Low Risk,0.75,1.0.0
+2023-02-23,Air India,AKD,JGA,16,16,3,2,0,0,Clear/Partly Cloudy,26.8,55.2,4.4,11.3,0.0,7.9,22.8,0,17.3,AI8427,0,Not Delayed,0.0166,Low Risk,0.75,1.0.0
+2025-10-20,Air India,GWL,CCU,23,32,0,10,0,0,Rain,32.2,58.0,5.2,11.9,3.1,25.2,39.7,6,19.5,AI7135,0,Not Delayed,0.0419,Low Risk,0.75,1.0.0
+2023-03-26,IndiGo,CCU,BOM,18,18,6,3,1,1,Clear/Partly Cloudy,20.8,50.2,12.8,11.3,0.0,31.7,100.0,7,42.1,IN8408,1,Delayed,0.955,High / Critical Risk,0.75,1.0.0
+2025-12-08,IndiGo,COK,JGA,5,52,0,12,0,0,Clear/Partly Cloudy,22.2,62.0,3.5,11.4,0.3,0.0,55.4,5,28.7,IN8175,1,Delayed,0.952,High / Critical Risk,0.75,1.0.0
+2025-04-22,Akasa Air,HYD,DEL,13,5,1,4,0,0,Clear/Partly Cloudy,26.2,50.4,3.7,9.8,2.1,19.6,77.9,1,46.1,AK9605,1,Delayed,0.9595,High / Critical Risk,0.75,1.0.0
+2023-10-14,IndiGo,BBI,AMD,15,37,5,10,1,0,Clear/Partly Cloudy,23.3,44.2,5.9,11.0,2.5,20.9,49.2,9,31.3,IN211,1,Delayed,0.9645,High / Critical Risk,0.75,1.0.0
+2025-09-24,IndiGo,HYD,AGR,6,20,2,9,0,0,Clear/Partly Cloudy,24.7,63.4,4.4,11.4,1.2,23.7,47.0,33,44.9,IN8217,1,Delayed,0.982,High / Critical Risk,0.75,1.0.0
+2023-07-21,Air India,BLR,IXG,22,9,4,7,0,0,Clear/Partly Cloudy,37.1,74.8,2.4,10.6,0.7,9.2,44.6,2,18.3,AI5374,0,Not Delayed,0.1005,Low Risk,0.75,1.0.0
+2024-02-04,Air India Express,BOM,HYD,16,40,6,2,1,0,Clear/Partly Cloudy,20.2,55.8,2.0,12.0,2.2,17.1,68.0,7,36.9,AI1825,1,Delayed,0.972,High / Critical Risk,0.75,1.0.0
+2025-10-19,Air India,BOM,AMD,22,58,6,10,1,0,Clear/Partly Cloudy,23.8,58.7,12.7,11.9,0.0,9.6,82.7,6,46.9,AI863,1,Delayed,0.9665,High / Critical Risk,0.75,1.0.0
+2024-03-25,Air India,MAA,IXJ,11,2,0,3,0,0,Rain,17.4,45.1,2.5,11.9,3.2,34.5,39.8,10,31.3,AI8224,1,Delayed,0.7784,High / Critical Risk,0.75,1.0.0
+2023-10-29,Air India Express,HYD,TRV,15,52,6,10,1,0,Clear/Partly Cloudy,24.5,56.0,1.5,10.5,2.4,13.8,56.1,0,35.6,AI2049,1,Delayed,0.96,High / Critical Risk,0.75,1.0.0
+2023-08-08,IndiGo,CCU,GAY,8,28,1,8,0,1,Clear/Partly Cloudy,34.0,55.0,3.9,12.0,0.0,31.5,78.6,12,52.3,IN9376,1,Delayed,0.9541,High / Critical Risk,0.75,1.0.0
+2024-05-31,SpiceJet,DEL,AMD,20,5,4,5,0,1,Clear/Partly Cloudy,31.6,52.9,1.1,10.7,0.0,25.1,100.0,2,39.5,SP8068,1,Delayed,0.9606,High / Critical Risk,0.75,1.0.0
+2025-08-24,IndiGo,HYD,CCU,12,32,6,8,1,0,Rain,26.6,47.7,10.3,9.6,4.0,39.6,71.8,3,33.8,IN4730,1,Delayed,0.9654,High / Critical Risk,0.75,1.0.0

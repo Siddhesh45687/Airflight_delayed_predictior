@@ -1,0 +1,1158 @@
+{
+  "dataset_path": "C:\\Users\\Siddhesh\\.gemini\\antigravity\\scratch\\aeropredict_ai\\data\\raw\\india_flight_delay_model_input.csv",
+  "validation": {
+    "passed": true,
+    "row_count": 150000,
+    "column_count": 23,
+    "errors": [],
+    "warnings": [],
+    "missing_columns": [],
+    "unexpected_columns": [],
+    "dtype_summary": {
+      "Flight_Date": "datetime64[us]",
+      "Airline": "str",
+      "Flight_Number": "str",
+      "Origin_Airport": "str",
+      "Destination_Airport": "str",
+      "Scheduled_Departure_Hour": "int64",
+      "Scheduled_Departure_Minute": "int64",
+      "Day_of_Week": "int64",
+      "Month": "int64",
+      "Is_Weekend": "int64",
+      "Peak_Hour": "int64",
+      "Weather": "str",
+      "Temperature_C": "float64",
+      "Humidity_pct": "float64",
+      "Wind_Speed_kmh": "float64",
+      "Visibility_km": "float64",
+      "Rainfall_mm": "float64",
+      "Cloud_Cover_pct": "float64",
+      "Origin_Congestion_Index": "float64",
+      "Previous_Flight_Delay_Minutes": "int64",
+      "Turnaround_Risk_Index": "float64",
+      "Departure_Delay": "int64",
+      "Delay_Target": "int64"
+    },
+    "missing_values": {
+      "Flight_Date": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Airline": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Flight_Number": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Origin_Airport": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Destination_Airport": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Scheduled_Departure_Hour": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Scheduled_Departure_Minute": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Day_of_Week": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Month": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Is_Weekend": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Peak_Hour": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Weather": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Temperature_C": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Humidity_pct": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Wind_Speed_kmh": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Visibility_km": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Rainfall_mm": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Cloud_Cover_pct": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Origin_Congestion_Index": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Previous_Flight_Delay_Minutes": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Turnaround_Risk_Index": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Departure_Delay": {
+        "count": 0,
+        "pct": 0.0
+      },
+      "Delay_Target": {
+        "count": 0,
+        "pct": 0.0
+      }
+    },
+    "duplicate_rows": 0,
+    "exact_flight_key_duplicates": 0,
+    "out_of_bounds_counts": {
+      "Scheduled_Departure_Hour": 0,
+      "Scheduled_Departure_Minute": 0,
+      "Day_of_Week": 0,
+      "Month": 0,
+      "Is_Weekend": 0,
+      "Peak_Hour": 0,
+      "Temperature_C": 0,
+      "Humidity_pct": 0,
+      "Wind_Speed_kmh": 0,
+      "Visibility_km": 0,
+      "Rainfall_mm": 0,
+      "Cloud_Cover_pct": 0,
+      "Origin_Congestion_Index": 0,
+      "Previous_Flight_Delay_Minutes": 0,
+      "Turnaround_Risk_Index": 0
+    },
+    "outlier_summary": {
+      "Temperature_C": {
+        "q1": 22.9,
+        "median": 27.0,
+        "q3": 31.1,
+        "iqr": 8.2,
+        "lower_fence": 10.6,
+        "upper_fence": 43.4,
+        "outlier_count": 76,
+        "outlier_pct": 0.051,
+        "min": 10.0,
+        "max": 45.0
+      },
+      "Humidity_pct": {
+        "q1": 49.5,
+        "median": 56.3,
+        "q3": 63.2,
+        "iqr": 13.7,
+        "lower_fence": 28.95,
+        "upper_fence": 83.75,
+        "outlier_count": 1038,
+        "outlier_pct": 0.692,
+        "min": 20.0,
+        "max": 100.0
+      },
+      "Wind_Speed_kmh": {
+        "q1": 2.9,
+        "median": 5.0,
+        "q3": 8.1,
+        "iqr": 5.2,
+        "lower_fence": -4.9,
+        "upper_fence": 15.9,
+        "outlier_count": 4666,
+        "outlier_pct": 3.111,
+        "min": 0.0,
+        "max": 35.0
+      },
+      "Visibility_km": {
+        "q1": 10.0,
+        "median": 10.9,
+        "q3": 11.7,
+        "iqr": 1.7,
+        "lower_fence": 7.45,
+        "upper_fence": 14.25,
+        "outlier_count": 1163,
+        "outlier_pct": 0.775,
+        "min": 5.1,
+        "max": 15.0
+      },
+      "Rainfall_mm": {
+        "q1": 0.0,
+        "median": 0.6,
+        "q3": 2.5,
+        "iqr": 2.5,
+        "lower_fence": -3.75,
+        "upper_fence": 6.25,
+        "outlier_count": 8692,
+        "outlier_pct": 5.795,
+        "min": 0.0,
+        "max": 30.4
+      },
+      "Cloud_Cover_pct": {
+        "q1": 15.8,
+        "median": 24.8,
+        "q3": 33.8,
+        "iqr": 18.0,
+        "lower_fence": -11.2,
+        "upper_fence": 60.8,
+        "outlier_count": 633,
+        "outlier_pct": 0.422,
+        "min": 0.0,
+        "max": 90.1
+      },
+      "Origin_Congestion_Index": {
+        "q1": 60.9,
+        "median": 72.7,
+        "q3": 88.8,
+        "iqr": 27.9,
+        "lower_fence": 19.05,
+        "upper_fence": 130.65,
+        "outlier_count": 969,
+        "outlier_pct": 0.646,
+        "min": 0.0,
+        "max": 100.0
+      },
+      "Previous_Flight_Delay_Minutes": {
+        "q1": 1.0,
+        "median": 4.0,
+        "q3": 9.0,
+        "iqr": 8.0,
+        "lower_fence": -11.0,
+        "upper_fence": 21.0,
+        "outlier_count": 4873,
+        "outlier_pct": 3.249,
+        "min": 0.0,
+        "max": 71.0
+      },
+      "Turnaround_Risk_Index": {
+        "q1": 29.9,
+        "median": 35.7,
+        "q3": 41.5,
+        "iqr": 11.6,
+        "lower_fence": 12.5,
+        "upper_fence": 58.9,
+        "outlier_count": 1369,
+        "outlier_pct": 0.913,
+        "min": 0.4,
+        "max": 88.2
+      },
+      "Departure_Delay": {
+        "q1": 39.0,
+        "median": 47.0,
+        "q3": 54.0,
+        "iqr": 15.0,
+        "lower_fence": 16.5,
+        "upper_fence": 76.5,
+        "outlier_count": 21230,
+        "outlier_pct": 14.153,
+        "min": 0.0,
+        "max": 119.0
+      }
+    },
+    "target_audit": {
+      "present": true,
+      "unique_values": [
+        0,
+        1
+      ],
+      "binary_valid": true,
+      "class_counts": {
+        "1": 129925,
+        "0": 20075
+      },
+      "delayed_rate_pct": 86.6167,
+      "non_delayed_rate_pct": 13.3833,
+      "departure_delay_by_target": {
+        "0": {
+          "count": 20075.0,
+          "min": 0.0,
+          "median": 0.0,
+          "mean": 0.0,
+          "max": 0.0
+        },
+        "1": {
+          "count": 129925.0,
+          "min": 19.0,
+          "median": 48.0,
+          "mean": 49.2565,
+          "max": 119.0
+        }
+      },
+      "match_rate_ge_15": 1.0,
+      "match_rate_gt_15": 1.0,
+      "match_rate_ge_30": 0.995493,
+      "match_rate_gt_30": 0.99256,
+      "match_rate_ge_45": 0.712507,
+      "match_rate_gt_45": 0.677713
+    },
+    "leakage_audit": {
+      "forbidden_post_departure_columns": [
+        "Departure_Delay"
+      ],
+      "identifier_columns": [
+        "Flight_Number"
+      ],
+      "flight_number_unique_count": 50854,
+      "flight_number_uniqueness_ratio": 0.339,
+      "date_min": "2023-01-01",
+      "date_max": "2025-12-30",
+      "unique_dates": 1095,
+      "monthly_target_rate_span": {
+        "min": 0.8574,
+        "max": 0.8753,
+        "num_months": 36
+      },
+      "Previous_Flight_Delay_Minutes_corr_with_target": 0.1151,
+      "Turnaround_Risk_Index_corr_with_target": 0.4096,
+      "Origin_Congestion_Index_corr_with_target": 0.4946,
+      "calendar_consistency": {
+        "day_of_week_match_rate": 1.0,
+        "month_match_rate": 1.0,
+        "is_weekend_match_rate": 1.0
+      }
+    }
+  },
+  "categorical_summary": {
+    "Airline": {
+      "unique_count": 9,
+      "top_values": {
+        "IndiGo": 60242,
+        "Air India": 26875,
+        "Air India Express": 15212,
+        "Akasa Air": 11937,
+        "SpiceJet": 11739,
+        "Vistara": 8994,
+        "Star Air": 6072,
+        "Alliance Air": 5915,
+        "Fly91": 3014
+      },
+      "delay_rate_by_category": {
+        "Alliance Air": {
+          "count": 5915,
+          "delay_rate_pct": 87.83
+        },
+        "SpiceJet": {
+          "count": 11739,
+          "delay_rate_pct": 87.58
+        },
+        "Air India Express": {
+          "count": 15212,
+          "delay_rate_pct": 87.5
+        },
+        "Star Air": {
+          "count": 6072,
+          "delay_rate_pct": 87.38
+        },
+        "Fly91": {
+          "count": 3014,
+          "delay_rate_pct": 86.99
+        },
+        "Air India": {
+          "count": 26875,
+          "delay_rate_pct": 86.88
+        },
+        "IndiGo": {
+          "count": 60242,
+          "delay_rate_pct": 86.23
+        },
+        "Vistara": {
+          "count": 8994,
+          "delay_rate_pct": 85.81
+        },
+        "Akasa Air": {
+          "count": 11937,
+          "delay_rate_pct": 85.42
+        }
+      }
+    },
+    "Flight_Number": {
+      "unique_count": 50854,
+      "top_values": {
+        "IN1650": 17,
+        "IN4477": 16,
+        "IN7914": 16,
+        "IN4174": 16,
+        "IN1205": 16,
+        "IN8815": 15,
+        "IN5856": 15,
+        "IN9540": 15,
+        "IN7701": 15,
+        "IN3794": 15
+      }
+    },
+    "Origin_Airport": {
+      "unique_count": 86,
+      "top_values": {
+        "DEL": 26337,
+        "BOM": 20363,
+        "BLR": 17398,
+        "HYD": 14461,
+        "MAA": 13019,
+        "CCU": 11697,
+        "COK": 10184,
+        "AMD": 8579,
+        "PBD": 393,
+        "IXJ": 387
+      },
+      "delay_rate_by_category": {
+        "COK": {
+          "count": 10184,
+          "delay_rate_pct": 93.31
+        },
+        "MAA": {
+          "count": 13019,
+          "delay_rate_pct": 93.0
+        },
+        "AMD": {
+          "count": 8579,
+          "delay_rate_pct": 92.69
+        },
+        "DEL": {
+          "count": 26337,
+          "delay_rate_pct": 92.65
+        },
+        "CCU": {
+          "count": 11697,
+          "delay_rate_pct": 92.61
+        },
+        "BLR": {
+          "count": 17398,
+          "delay_rate_pct": 92.49
+        },
+        "BOM": {
+          "count": 20363,
+          "delay_rate_pct": 92.39
+        },
+        "HYD": {
+          "count": 14461,
+          "delay_rate_pct": 92.37
+        },
+        "JDH": {
+          "count": 354,
+          "delay_rate_pct": 67.23
+        },
+        "IXC": {
+          "count": 377,
+          "delay_rate_pct": 66.58
+        },
+        "JAI": {
+          "count": 379,
+          "delay_rate_pct": 65.96
+        },
+        "PAT": {
+          "count": 357,
+          "delay_rate_pct": 64.71
+        },
+        "ATQ": {
+          "count": 360,
+          "delay_rate_pct": 63.89
+        },
+        "VOPN": {
+          "count": 351,
+          "delay_rate_pct": 63.53
+        },
+        "NDC": {
+          "count": 367,
+          "delay_rate_pct": 63.22
+        },
+        "DIU": {
+          "count": 356,
+          "delay_rate_pct": 63.2
+        },
+        "NAG": {
+          "count": 325,
+          "delay_rate_pct": 63.08
+        },
+        "BHU": {
+          "count": 379,
+          "delay_rate_pct": 63.06
+        },
+        "BDQ": {
+          "count": 359,
+          "delay_rate_pct": 62.95
+        },
+        "BHJ": {
+          "count": 334,
+          "delay_rate_pct": 62.87
+        }
+      }
+    },
+    "Destination_Airport": {
+      "unique_count": 86,
+      "top_values": {
+        "DEL": 23642,
+        "BOM": 19368,
+        "BLR": 16872,
+        "HYD": 14351,
+        "MAA": 13223,
+        "CCU": 11800,
+        "COK": 10525,
+        "AMD": 9069,
+        "CJB": 456,
+        "BDQ": 444
+      },
+      "delay_rate_by_category": {
+        "AMD": {
+          "count": 9069,
+          "delay_rate_pct": 90.99
+        },
+        "MAA": {
+          "count": 13223,
+          "delay_rate_pct": 90.72
+        },
+        "CCU": {
+          "count": 11800,
+          "delay_rate_pct": 90.43
+        },
+        "COK": {
+          "count": 10525,
+          "delay_rate_pct": 90.38
+        },
+        "HYD": {
+          "count": 14351,
+          "delay_rate_pct": 90.32
+        },
+        "BOM": {
+          "count": 19368,
+          "delay_rate_pct": 90.1
+        },
+        "DEL": {
+          "count": 23642,
+          "delay_rate_pct": 89.87
+        },
+        "BLR": {
+          "count": 16872,
+          "delay_rate_pct": 89.73
+        },
+        "IXR": {
+          "count": 361,
+          "delay_rate_pct": 78.39
+        },
+        "IXU": {
+          "count": 422,
+          "delay_rate_pct": 77.25
+        },
+        "VTU": {
+          "count": 404,
+          "delay_rate_pct": 76.98
+        },
+        "IDR": {
+          "count": 437,
+          "delay_rate_pct": 76.66
+        },
+        "SXR": {
+          "count": 397,
+          "delay_rate_pct": 76.57
+        },
+        "DHM": {
+          "count": 398,
+          "delay_rate_pct": 76.38
+        },
+        "AGR": {
+          "count": 414,
+          "delay_rate_pct": 76.33
+        },
+        "JAI": {
+          "count": 387,
+          "delay_rate_pct": 76.23
+        },
+        "BHU": {
+          "count": 376,
+          "delay_rate_pct": 75.8
+        },
+        "TRV": {
+          "count": 385,
+          "delay_rate_pct": 75.32
+        },
+        "RDP": {
+          "count": 392,
+          "delay_rate_pct": 75.26
+        },
+        "VOBL": {
+          "count": 399,
+          "delay_rate_pct": 75.19
+        }
+      }
+    },
+    "Weather": {
+      "unique_count": 4,
+      "top_values": {
+        "Clear/Partly Cloudy": 119250,
+        "Rain": 28801,
+        "Heavy Rain": 1945,
+        "Cloudy": 4
+      },
+      "delay_rate_by_category": {
+        "Cloudy": {
+          "count": 4,
+          "delay_rate_pct": 100.0
+        },
+        "Heavy Rain": {
+          "count": 1945,
+          "delay_rate_pct": 91.62
+        },
+        "Rain": {
+          "count": 28801,
+          "delay_rate_pct": 88.07
+        },
+        "Clear/Partly Cloudy": {
+          "count": 119250,
+          "delay_rate_pct": 86.18
+        }
+      }
+    }
+  },
+  "numerical_summary": {
+    "Scheduled_Departure_Hour": {
+      "count": 150000,
+      "mean": 14.0013,
+      "std": 5.4803,
+      "min": 5.0,
+      "p25": 9.0,
+      "median": 14.0,
+      "p75": 19.0,
+      "max": 23.0,
+      "skew": -0.001
+    },
+    "Scheduled_Departure_Minute": {
+      "count": 150000,
+      "mean": 29.5338,
+      "std": 17.322,
+      "min": 0.0,
+      "p25": 15.0,
+      "median": 30.0,
+      "p75": 45.0,
+      "max": 59.0,
+      "skew": -0.0006
+    },
+    "Day_of_Week": {
+      "count": 150000,
+      "mean": 2.9971,
+      "std": 2.004,
+      "min": 0.0,
+      "p25": 1.0,
+      "median": 3.0,
+      "p75": 5.0,
+      "max": 6.0,
+      "skew": 0.0021
+    },
+    "Month": {
+      "count": 150000,
+      "mean": 6.513,
+      "std": 3.4452,
+      "min": 1.0,
+      "p25": 4.0,
+      "median": 7.0,
+      "p75": 10.0,
+      "max": 12.0,
+      "skew": -0.0075
+    },
+    "Is_Weekend": {
+      "count": 150000,
+      "mean": 0.2868,
+      "std": 0.4523,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 1.0,
+      "max": 1.0,
+      "skew": 0.9427
+    },
+    "Peak_Hour": {
+      "count": 150000,
+      "mean": 0.4753,
+      "std": 0.4994,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 1.0,
+      "max": 1.0,
+      "skew": 0.099
+    },
+    "Temperature_C": {
+      "count": 150000,
+      "mean": 27.0281,
+      "std": 5.4892,
+      "min": 10.0,
+      "p25": 22.9,
+      "median": 27.0,
+      "p75": 31.1,
+      "max": 45.0,
+      "skew": -0.0061
+    },
+    "Humidity_pct": {
+      "count": 150000,
+      "mean": 56.333,
+      "std": 10.1616,
+      "min": 20.0,
+      "p25": 49.5,
+      "median": 56.3,
+      "p75": 63.2,
+      "max": 100.0,
+      "skew": 0.011
+    },
+    "Wind_Speed_kmh": {
+      "count": 150000,
+      "mean": 5.9938,
+      "std": 4.2232,
+      "min": 0.0,
+      "p25": 2.9,
+      "median": 5.0,
+      "p75": 8.1,
+      "max": 35.0,
+      "skew": 1.3839
+    },
+    "Visibility_km": {
+      "count": 150000,
+      "mean": 10.8916,
+      "std": 1.2716,
+      "min": 5.1,
+      "p25": 10.0,
+      "median": 10.9,
+      "p75": 11.7,
+      "max": 15.0,
+      "skew": -0.0422
+    },
+    "Rainfall_mm": {
+      "count": 150000,
+      "mean": 1.6662,
+      "std": 2.4097,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.6,
+      "p75": 2.5,
+      "max": 30.4,
+      "skew": 2.2396
+    },
+    "Cloud_Cover_pct": {
+      "count": 150000,
+      "mean": 25.0137,
+      "std": 13.0206,
+      "min": 0.0,
+      "p25": 15.8,
+      "median": 24.8,
+      "p75": 33.8,
+      "max": 90.1,
+      "skew": 0.2007
+    },
+    "Origin_Congestion_Index": {
+      "count": 150000,
+      "mean": 72.4062,
+      "std": 19.2777,
+      "min": 0.0,
+      "p25": 60.9,
+      "median": 72.7,
+      "p75": 88.8,
+      "max": 100.0,
+      "skew": -0.4498
+    },
+    "Previous_Flight_Delay_Minutes": {
+      "count": 150000,
+      "mean": 6.1708,
+      "std": 6.4835,
+      "min": 0.0,
+      "p25": 1.0,
+      "median": 4.0,
+      "p75": 9.0,
+      "max": 71.0,
+      "skew": 1.636
+    },
+    "Turnaround_Risk_Index": {
+      "count": 150000,
+      "mean": 35.7152,
+      "std": 8.7195,
+      "min": 0.4,
+      "p25": 29.9,
+      "median": 35.7,
+      "p75": 41.5,
+      "max": 88.2,
+      "skew": 0.0583
+    },
+    "Departure_Delay": {
+      "count": 150000,
+      "mean": 42.6643,
+      "std": 19.0167,
+      "min": 0.0,
+      "p25": 39.0,
+      "median": 47.0,
+      "p75": 54.0,
+      "max": 119.0,
+      "skew": -1.1787
+    },
+    "Delay_Target": {
+      "count": 150000,
+      "mean": 0.8662,
+      "std": 0.3405,
+      "min": 0.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 1.0,
+      "max": 1.0,
+      "skew": -2.1509
+    }
+  },
+  "correlations": {
+    "target_correlations": {
+      "Departure_Delay": 0.8819,
+      "Origin_Congestion_Index": 0.4946,
+      "Turnaround_Risk_Index": 0.4096,
+      "Peak_Hour": 0.2281,
+      "Previous_Flight_Delay_Minutes": 0.1151,
+      "Is_Weekend": 0.0845,
+      "Day_of_Week": 0.0662,
+      "Rainfall_mm": 0.0306,
+      "Scheduled_Departure_Hour": 0.0146,
+      "Visibility_km": -0.0081,
+      "Cloud_Cover_pct": 0.0062,
+      "Wind_Speed_kmh": 0.0046,
+      "Scheduled_Departure_Minute": 0.0034,
+      "Humidity_pct": 0.0031,
+      "Month": -0.001,
+      "Temperature_C": 0.0003
+    },
+    "matrix": {
+      "Scheduled_Departure_Hour": {
+        "Scheduled_Departure_Hour": 1.0,
+        "Scheduled_Departure_Minute": 0.0014,
+        "Day_of_Week": -0.0002,
+        "Month": 0.0018,
+        "Is_Weekend": -0.0004,
+        "Peak_Hour": 0.0604,
+        "Temperature_C": -0.0012,
+        "Humidity_pct": 0.0005,
+        "Wind_Speed_kmh": 0.0006,
+        "Visibility_km": -0.0042,
+        "Rainfall_mm": 0.0006,
+        "Cloud_Cover_pct": -0.0022,
+        "Origin_Congestion_Index": 0.0363,
+        "Previous_Flight_Delay_Minutes": -0.0029,
+        "Turnaround_Risk_Index": 0.0232,
+        "Departure_Delay": 0.0239,
+        "Delay_Target": 0.0146
+      },
+      "Scheduled_Departure_Minute": {
+        "Scheduled_Departure_Hour": 0.0014,
+        "Scheduled_Departure_Minute": 1.0,
+        "Day_of_Week": 0.0048,
+        "Month": -0.0009,
+        "Is_Weekend": 0.0037,
+        "Peak_Hour": -0.0012,
+        "Temperature_C": 0.0016,
+        "Humidity_pct": 0.0017,
+        "Wind_Speed_kmh": 0.0008,
+        "Visibility_km": 0.003,
+        "Rainfall_mm": -0.0009,
+        "Cloud_Cover_pct": -0.0013,
+        "Origin_Congestion_Index": 0.0015,
+        "Previous_Flight_Delay_Minutes": -0.0022,
+        "Turnaround_Risk_Index": -0.0006,
+        "Departure_Delay": 0.0031,
+        "Delay_Target": 0.0034
+      },
+      "Day_of_Week": {
+        "Scheduled_Departure_Hour": -0.0002,
+        "Scheduled_Departure_Minute": 0.0048,
+        "Day_of_Week": 1.0,
+        "Month": 0.0042,
+        "Is_Weekend": 0.7919,
+        "Peak_Hour": -0.0025,
+        "Temperature_C": -0.0022,
+        "Humidity_pct": 0.0008,
+        "Wind_Speed_kmh": -0.0023,
+        "Visibility_km": 0.0006,
+        "Rainfall_mm": 0.0031,
+        "Cloud_Cover_pct": 0.0042,
+        "Origin_Congestion_Index": 0.1306,
+        "Previous_Flight_Delay_Minutes": -0.0015,
+        "Turnaround_Risk_Index": 0.0841,
+        "Departure_Delay": 0.0744,
+        "Delay_Target": 0.0662
+      },
+      "Month": {
+        "Scheduled_Departure_Hour": 0.0018,
+        "Scheduled_Departure_Minute": -0.0009,
+        "Day_of_Week": 0.0042,
+        "Month": 1.0,
+        "Is_Weekend": 0.0075,
+        "Peak_Hour": -0.0067,
+        "Temperature_C": 0.1525,
+        "Humidity_pct": -0.0002,
+        "Wind_Speed_kmh": 0.0041,
+        "Visibility_km": 0.0035,
+        "Rainfall_mm": -0.0012,
+        "Cloud_Cover_pct": -0.0003,
+        "Origin_Congestion_Index": -0.0037,
+        "Previous_Flight_Delay_Minutes": -0.0024,
+        "Turnaround_Risk_Index": -0.0051,
+        "Departure_Delay": -0.0002,
+        "Delay_Target": -0.001
+      },
+      "Is_Weekend": {
+        "Scheduled_Departure_Hour": -0.0004,
+        "Scheduled_Departure_Minute": 0.0037,
+        "Day_of_Week": 0.7919,
+        "Month": 0.0075,
+        "Is_Weekend": 1.0,
+        "Peak_Hour": -0.0055,
+        "Temperature_C": -0.0026,
+        "Humidity_pct": 0.0034,
+        "Wind_Speed_kmh": -0.0011,
+        "Visibility_km": -0.0034,
+        "Rainfall_mm": 0.003,
+        "Cloud_Cover_pct": 0.0051,
+        "Origin_Congestion_Index": 0.1645,
+        "Previous_Flight_Delay_Minutes": -0.0034,
+        "Turnaround_Risk_Index": 0.1065,
+        "Departure_Delay": 0.0949,
+        "Delay_Target": 0.0845
+      },
+      "Peak_Hour": {
+        "Scheduled_Departure_Hour": 0.0604,
+        "Scheduled_Departure_Minute": -0.0012,
+        "Day_of_Week": -0.0025,
+        "Month": -0.0067,
+        "Is_Weekend": -0.0055,
+        "Peak_Hour": 1.0,
+        "Temperature_C": -0.0001,
+        "Humidity_pct": -0.0009,
+        "Wind_Speed_kmh": 0.0021,
+        "Visibility_km": -0.0,
+        "Rainfall_mm": 0.0007,
+        "Cloud_Cover_pct": -0.0012,
+        "Origin_Congestion_Index": 0.6245,
+        "Previous_Flight_Delay_Minutes": -0.0007,
+        "Turnaround_Risk_Index": 0.4136,
+        "Departure_Delay": 0.3978,
+        "Delay_Target": 0.2281
+      },
+      "Temperature_C": {
+        "Scheduled_Departure_Hour": -0.0012,
+        "Scheduled_Departure_Minute": 0.0016,
+        "Day_of_Week": -0.0022,
+        "Month": 0.1525,
+        "Is_Weekend": -0.0026,
+        "Peak_Hour": -0.0001,
+        "Temperature_C": 1.0,
+        "Humidity_pct": -0.0011,
+        "Wind_Speed_kmh": 0.0053,
+        "Visibility_km": -0.0024,
+        "Rainfall_mm": -0.0001,
+        "Cloud_Cover_pct": -0.0001,
+        "Origin_Congestion_Index": 0.0009,
+        "Previous_Flight_Delay_Minutes": 0.0013,
+        "Turnaround_Risk_Index": 0.0031,
+        "Departure_Delay": 0.0017,
+        "Delay_Target": 0.0003
+      },
+      "Humidity_pct": {
+        "Scheduled_Departure_Hour": 0.0005,
+        "Scheduled_Departure_Minute": 0.0017,
+        "Day_of_Week": 0.0008,
+        "Month": -0.0002,
+        "Is_Weekend": 0.0034,
+        "Peak_Hour": -0.0009,
+        "Temperature_C": -0.0011,
+        "Humidity_pct": 1.0,
+        "Wind_Speed_kmh": 0.0022,
+        "Visibility_km": -0.2424,
+        "Rainfall_mm": 0.1809,
+        "Cloud_Cover_pct": 0.3815,
+        "Origin_Congestion_Index": -0.0018,
+        "Previous_Flight_Delay_Minutes": -0.0014,
+        "Turnaround_Risk_Index": -0.0068,
+        "Departure_Delay": 0.0176,
+        "Delay_Target": 0.0031
+      },
+      "Wind_Speed_kmh": {
+        "Scheduled_Departure_Hour": 0.0006,
+        "Scheduled_Departure_Minute": 0.0008,
+        "Day_of_Week": -0.0023,
+        "Month": 0.0041,
+        "Is_Weekend": -0.0011,
+        "Peak_Hour": 0.0021,
+        "Temperature_C": 0.0053,
+        "Humidity_pct": 0.0022,
+        "Wind_Speed_kmh": 1.0,
+        "Visibility_km": 0.0042,
+        "Rainfall_mm": -0.0047,
+        "Cloud_Cover_pct": 0.004,
+        "Origin_Congestion_Index": -0.0006,
+        "Previous_Flight_Delay_Minutes": 0.0004,
+        "Turnaround_Risk_Index": -0.0001,
+        "Departure_Delay": 0.0029,
+        "Delay_Target": 0.0046
+      },
+      "Visibility_km": {
+        "Scheduled_Departure_Hour": -0.0042,
+        "Scheduled_Departure_Minute": 0.003,
+        "Day_of_Week": 0.0006,
+        "Month": 0.0035,
+        "Is_Weekend": -0.0034,
+        "Peak_Hour": -0.0,
+        "Temperature_C": -0.0024,
+        "Humidity_pct": -0.2424,
+        "Wind_Speed_kmh": 0.0042,
+        "Visibility_km": 1.0,
+        "Rainfall_mm": -0.2604,
+        "Cloud_Cover_pct": -0.1416,
+        "Origin_Congestion_Index": 0.0032,
+        "Previous_Flight_Delay_Minutes": -0.003,
+        "Turnaround_Risk_Index": 0.0012,
+        "Departure_Delay": -0.0276,
+        "Delay_Target": -0.0081
+      },
+      "Rainfall_mm": {
+        "Scheduled_Departure_Hour": 0.0006,
+        "Scheduled_Departure_Minute": -0.0009,
+        "Day_of_Week": 0.0031,
+        "Month": -0.0012,
+        "Is_Weekend": 0.003,
+        "Peak_Hour": 0.0007,
+        "Temperature_C": -0.0001,
+        "Humidity_pct": 0.1809,
+        "Wind_Speed_kmh": -0.0047,
+        "Visibility_km": -0.2604,
+        "Rainfall_mm": 1.0,
+        "Cloud_Cover_pct": 0.2796,
+        "Origin_Congestion_Index": -0.0003,
+        "Previous_Flight_Delay_Minutes": -0.0008,
+        "Turnaround_Risk_Index": -0.0018,
+        "Departure_Delay": 0.1057,
+        "Delay_Target": 0.0306
+      },
+      "Cloud_Cover_pct": {
+        "Scheduled_Departure_Hour": -0.0022,
+        "Scheduled_Departure_Minute": -0.0013,
+        "Day_of_Week": 0.0042,
+        "Month": -0.0003,
+        "Is_Weekend": 0.0051,
+        "Peak_Hour": -0.0012,
+        "Temperature_C": -0.0001,
+        "Humidity_pct": 0.3815,
+        "Wind_Speed_kmh": 0.004,
+        "Visibility_km": -0.1416,
+        "Rainfall_mm": 0.2796,
+        "Cloud_Cover_pct": 1.0,
+        "Origin_Congestion_Index": -0.0036,
+        "Previous_Flight_Delay_Minutes": 0.0011,
+        "Turnaround_Risk_Index": -0.0036,
+        "Departure_Delay": 0.0271,
+        "Delay_Target": 0.0062
+      },
+      "Origin_Congestion_Index": {
+        "Scheduled_Departure_Hour": 0.0363,
+        "Scheduled_Departure_Minute": 0.0015,
+        "Day_of_Week": 0.1306,
+        "Month": -0.0037,
+        "Is_Weekend": 0.1645,
+        "Peak_Hour": 0.6245,
+        "Temperature_C": 0.0009,
+        "Humidity_pct": -0.0018,
+        "Wind_Speed_kmh": -0.0006,
+        "Visibility_km": 0.0032,
+        "Rainfall_mm": -0.0003,
+        "Cloud_Cover_pct": -0.0036,
+        "Origin_Congestion_Index": 1.0,
+        "Previous_Flight_Delay_Minutes": 0.0011,
+        "Turnaround_Risk_Index": 0.6634,
+        "Departure_Delay": 0.6214,
+        "Delay_Target": 0.4946
+      },
+      "Previous_Flight_Delay_Minutes": {
+        "Scheduled_Departure_Hour": -0.0029,
+        "Scheduled_Departure_Minute": -0.0022,
+        "Day_of_Week": -0.0015,
+        "Month": -0.0024,
+        "Is_Weekend": -0.0034,
+        "Peak_Hour": -0.0007,
+        "Temperature_C": 0.0013,
+        "Humidity_pct": -0.0014,
+        "Wind_Speed_kmh": 0.0004,
+        "Visibility_km": -0.003,
+        "Rainfall_mm": -0.0008,
+        "Cloud_Cover_pct": 0.0011,
+        "Origin_Congestion_Index": 0.0011,
+        "Previous_Flight_Delay_Minutes": 1.0,
+        "Turnaround_Risk_Index": 0.4817,
+        "Departure_Delay": 0.2185,
+        "Delay_Target": 0.1151
+      },
+      "Turnaround_Risk_Index": {
+        "Scheduled_Departure_Hour": 0.0232,
+        "Scheduled_Departure_Minute": -0.0006,
+        "Day_of_Week": 0.0841,
+        "Month": -0.0051,
+        "Is_Weekend": 0.1065,
+        "Peak_Hour": 0.4136,
+        "Temperature_C": 0.0031,
+        "Humidity_pct": -0.0068,
+        "Wind_Speed_kmh": -0.0001,
+        "Visibility_km": 0.0012,
+        "Rainfall_mm": -0.0018,
+        "Cloud_Cover_pct": -0.0036,
+        "Origin_Congestion_Index": 0.6634,
+        "Previous_Flight_Delay_Minutes": 0.4817,
+        "Turnaround_Risk_Index": 1.0,
+        "Departure_Delay": 0.5352,
+        "Delay_Target": 0.4096
+      },
+      "Departure_Delay": {
+        "Scheduled_Departure_Hour": 0.0239,
+        "Scheduled_Departure_Minute": 0.0031,
+        "Day_of_Week": 0.0744,
+        "Month": -0.0002,
+        "Is_Weekend": 0.0949,
+        "Peak_Hour": 0.3978,
+        "Temperature_C": 0.0017,
+        "Humidity_pct": 0.0176,
+        "Wind_Speed_kmh": 0.0029,
+        "Visibility_km": -0.0276,
+        "Rainfall_mm": 0.1057,
+        "Cloud_Cover_pct": 0.0271,
+        "Origin_Congestion_Index": 0.6214,
+        "Previous_Flight_Delay_Minutes": 0.2185,
+        "Turnaround_Risk_Index": 0.5352,
+        "Departure_Delay": 1.0,
+        "Delay_Target": 0.8819
+      },
+      "Delay_Target": {
+        "Scheduled_Departure_Hour": 0.0146,
+        "Scheduled_Departure_Minute": 0.0034,
+        "Day_of_Week": 0.0662,
+        "Month": -0.001,
+        "Is_Weekend": 0.0845,
+        "Peak_Hour": 0.2281,
+        "Temperature_C": 0.0003,
+        "Humidity_pct": 0.0031,
+        "Wind_Speed_kmh": 0.0046,
+        "Visibility_km": -0.0081,
+        "Rainfall_mm": 0.0306,
+        "Cloud_Cover_pct": 0.0062,
+        "Origin_Congestion_Index": 0.4946,
+        "Previous_Flight_Delay_Minutes": 0.1151,
+        "Turnaround_Risk_Index": 0.4096,
+        "Departure_Delay": 0.8819,
+        "Delay_Target": 1.0
+      }
+    }
+  }
+}

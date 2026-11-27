@@ -1,0 +1,253 @@
+{
+  "prediction_id": "63c1f86a-f23e-43cc-83f5-d291a91627d5",
+  "predicted_delay": 1,
+  "prediction_label": "Delayed",
+  "delay_probability": 0.9896,
+  "decision_threshold": 0.75,
+  "risk_category": "High / Critical Risk",
+  "risk_color": "#EF4444",
+  "confidence_level": "Moderate Separation",
+  "confidence_note": "Probability 99.0% sits 24.0% away from the 75% decision threshold. Trained on historical benchmark data; does not incorporate live ATC/NOTAM feeds.",
+  "model_name": "LightGBM",
+  "model_version": "1.0.0",
+  "explanation": {
+    "base_value": 2.59102,
+    "total_shap_sum": 1.96524,
+    "increasing_drivers": [
+      {
+        "feature": "Congestion_x_Turnaround",
+        "shap_value": 0.3117,
+        "abs_shap": 0.3117,
+        "direction": "Increases Delay Risk",
+        "domain": "Airport Congestion"
+      },
+      {
+        "feature": "Cloud_Cover_pct",
+        "shap_value": 0.28308,
+        "abs_shap": 0.28308,
+        "direction": "Increases Delay Risk",
+        "domain": "Weather"
+      },
+      {
+        "feature": "Weather_Severity",
+        "shap_value": 0.28155,
+        "abs_shap": 0.28155,
+        "direction": "Increases Delay Risk",
+        "domain": "Weather"
+      },
+      {
+        "feature": "Origin_Congestion_Index",
+        "shap_value": 0.26272,
+        "abs_shap": 0.26272,
+        "direction": "Increases Delay Risk",
+        "domain": "Airport Congestion"
+      },
+      {
+        "feature": "Humidity_pct",
+        "shap_value": 0.2568,
+        "abs_shap": 0.2568,
+        "direction": "Increases Delay Risk",
+        "domain": "Weather"
+      },
+      {
+        "feature": "Departure_Time_Sin",
+        "shap_value": 0.17388,
+        "abs_shap": 0.17388,
+        "direction": "Increases Delay Risk",
+        "domain": "Schedule & Calendar"
+      },
+      {
+        "feature": "Previous_Flight_Delay_Minutes",
+        "shap_value": 0.11044,
+        "abs_shap": 0.11044,
+        "direction": "Increases Delay Risk",
+        "domain": "Previous Operational Delays"
+      },
+      {
+        "feature": "Inbound_Delay_Ratio",
+        "shap_value": 0.10313,
+        "abs_shap": 0.10313,
+        "direction": "Increases Delay Risk",
+        "domain": "Previous Operational Delays"
+      },
+      {
+        "feature": "Route_Frequency",
+        "shap_value": 0.06938,
+        "abs_shap": 0.06938,
+        "direction": "Increases Delay Risk",
+        "domain": "Airport Congestion"
+      },
+      {
+        "feature": "Rainfall_mm",
+        "shap_value": 0.06681,
+        "abs_shap": 0.06681,
+        "direction": "Increases Delay Risk",
+        "domain": "Weather"
+      }
+    ],
+    "reducing_drivers": [
+      {
+        "feature": "Wind_Speed_kmh",
+        "shap_value": -0.16638,
+        "abs_shap": 0.16638,
+        "direction": "Reduces Delay Risk",
+        "domain": "Weather"
+      },
+      {
+        "feature": "Day_of_Week",
+        "shap_value": -0.03721,
+        "abs_shap": 0.03721,
+        "direction": "Reduces Delay Risk",
+        "domain": "Schedule & Calendar"
+      },
+      {
+        "feature": "Day_of_Week_Sin",
+        "shap_value": -0.03177,
+        "abs_shap": 0.03177,
+        "direction": "Reduces Delay Risk",
+        "domain": "Schedule & Calendar"
+      },
+      {
+        "feature": "Temperature_C",
+        "shap_value": -0.01163,
+        "abs_shap": 0.01163,
+        "direction": "Reduces Delay Risk",
+        "domain": "Weather"
+      },
+      {
+        "feature": "Month_Cos",
+        "shap_value": -0.00997,
+        "abs_shap": 0.00997,
+        "direction": "Reduces Delay Risk",
+        "domain": "Schedule & Calendar"
+      },
+      {
+        "feature": "Origin_Airport_CCU",
+        "shap_value": -0.00834,
+        "abs_shap": 0.00834,
+        "direction": "Reduces Delay Risk",
+        "domain": "Airport Congestion"
+      },
+      {
+        "feature": "Origin_Traffic_Share",
+        "shap_value": -0.00776,
+        "abs_shap": 0.00776,
+        "direction": "Reduces Delay Risk",
+        "domain": "Airport Congestion"
+      },
+      {
+        "feature": "Airline_Vistara",
+        "shap_value": -0.00602,
+        "abs_shap": 0.00602,
+        "direction": "Reduces Delay Risk",
+        "domain": "Airline Carrier"
+      },
+      {
+        "feature": "Seasonal_Indicator_Post_Monsoon",
+        "shap_value": -0.00571,
+        "abs_shap": 0.00571,
+        "direction": "Reduces Delay Risk",
+        "domain": "Schedule & Calendar"
+      },
+      {
+        "feature": "Destination_Traffic_Share",
+        "shap_value": -0.00474,
+        "abs_shap": 0.00474,
+        "direction": "Reduces Delay Risk",
+        "domain": "Destination Route"
+      }
+    ],
+    "top_drivers": [
+      {
+        "feature": "Congestion_x_Turnaround",
+        "shap_value": 0.3117,
+        "abs_shap": 0.3117,
+        "direction": "Increases Delay Risk",
+        "domain": "Airport Congestion"
+      },
+      {
+        "feature": "Cloud_Cover_pct",
+        "shap_value": 0.28308,
+        "abs_shap": 0.28308,
+        "direction": "Increases Delay Risk",
+        "domain": "Weather"
+      },
+      {
+        "feature": "Weather_Severity",
+        "shap_value": 0.28155,
+        "abs_shap": 0.28155,
+        "direction": "Increases Delay Risk",
+        "domain": "Weather"
+      },
+      {
+        "feature": "Origin_Congestion_Index",
+        "shap_value": 0.26272,
+        "abs_shap": 0.26272,
+        "direction": "Increases Delay Risk",
+        "domain": "Airport Congestion"
+      },
+      {
+        "feature": "Humidity_pct",
+        "shap_value": 0.2568,
+        "abs_shap": 0.2568,
+        "direction": "Increases Delay Risk",
+        "domain": "Weather"
+      },
+      {
+        "feature": "Departure_Time_Sin",
+        "shap_value": 0.17388,
+        "abs_shap": 0.17388,
+        "direction": "Increases Delay Risk",
+        "domain": "Schedule & Calendar"
+      },
+      {
+        "feature": "Wind_Speed_kmh",
+        "shap_value": -0.16638,
+        "abs_shap": 0.16638,
+        "direction": "Reduces Delay Risk",
+        "domain": "Weather"
+      },
+      {
+        "feature": "Previous_Flight_Delay_Minutes",
+        "shap_value": 0.11044,
+        "abs_shap": 0.11044,
+        "direction": "Increases Delay Risk",
+        "domain": "Previous Operational Delays"
+      },
+      {
+        "feature": "Inbound_Delay_Ratio",
+        "shap_value": 0.10313,
+        "abs_shap": 0.10313,
+        "direction": "Increases Delay Risk",
+        "domain": "Previous Operational Delays"
+      },
+      {
+        "feature": "Route_Frequency",
+        "shap_value": 0.06938,
+        "abs_shap": 0.06938,
+        "direction": "Increases Delay Risk",
+        "domain": "Airport Congestion"
+      }
+    ],
+    "domain_effects": {
+      "Weather": 0.7453,
+      "Airport Congestion": 0.7255,
+      "Previous Operational Delays": 0.247,
+      "Schedule & Calendar": 0.22871,
+      "Airline Carrier": 0.01871,
+      "Destination Route": 1e-05
+    },
+    "weather_narrative": "Weather features increased predicted delay score (+0.745 log-odds/margin). Observed inputs: Rain, Rain=5.2 mm, Visibility=7.8 km.",
+    "congestion_narrative": "Airport Congestion features increased predicted delay score (+0.726 log-odds/margin). Origin=BOM, Congestion=86.0, Peak_Hour=1.",
+    "operational_narrative": "Previous Operational Delays features increased predicted delay score (+0.247 log-odds/margin). Inbound Delay=18.0 min, Turnaround Risk=52.0.",
+    "disclaimer": "SHAP values quantify statistical feature attributions within the trained model relative to the training baseline and do not establish causal proof."
+  },
+  "operational_considerations": [
+    "Elevated departure delay likelihood: evaluate slot buffer and proactive passenger/crew schedule notifications.",
+    "High origin congestion (86.0/100) / peak bank window: monitor pushback clearance and taxi-out queues early.",
+    "Inbound propagation / turnaround pressure (Inbound=18 min, Turnaround Risk=52.0): prioritize gate turnaround readiness or tail swap review.",
+    "Adverse weather parameters (Rain=5.2 mm, Visibility=7.8 km, Wind=14.2 km/h): review weather briefing and ATC flow programs."
+  ],
+  "warnings": [],
+  "estimated_fields": []
+}

@@ -1,0 +1,33 @@
+{
+  "row_count": 150000,
+  "delayed_pct": 86.62,
+  "airlines_count": 9,
+  "origin_airports_count": 86,
+  "destination_airports_count": 86,
+  "html_charts": [
+    "01_departure_delay_distribution.html",
+    "02_delayed_vs_nondelayed.html",
+    "03_airline_delay_rate.html",
+    "04_airport_delay_rate.html",
+    "05_origin_vs_destination_heatmap.html",
+    "06_monthly_delay_trends.html",
+    "07_day_of_week_analysis.html",
+    "08_departure_hour_analysis.html",
+    "09_peak_vs_nonpeak.html",
+    "10_weather_impact.html",
+    "11_rainfall_vs_delay.html",
+    "12_visibility_vs_delay.html",
+    "13_humidity_vs_delay.html",
+    "14_wind_speed_vs_delay.html",
+    "15_congestion_vs_delay.html",
+    "16_previous_delay_vs_delay.html",
+    "17_turnaround_risk_vs_delay.html",
+    "18_correlation_heatmap.html",
+    "19_pairwise_relationships.html",
+    "20_route_delay_distribution.html"
+  ],
+  "png_charts": [
+    "eda_executive_summary.png",
+    "eda_correlation_heatmap.png"
+  ]
+}
